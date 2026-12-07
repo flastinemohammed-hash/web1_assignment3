@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>My Semantic Blog - Assignment 3</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f0f0f0;
+            margin: 20px;
+        }
+
+        header {
+            background-color: #2b4c7e;
+            color: white;
+            padding: 15px;
+        }
+
+        nav a {
+            color: white;
+            margin-right: 15px;
+            text-decoration: none;
+        }
+
+        main {
+            background-color: white;
+            padding: 15px;
+            margin-top: 15px;
+            width: 65%;
+            float: left;
+        }
+
+        aside {
+            background-color: #ffffff;
+            padding: 15px;
+            margin-top: 15px;
+            width: 28%;
+            float: right;
+        }
+
+        figure {
+            margin: 15px 0;
+        }
+
+        figure img {
+            width: 100%;
+            max-width: 500px;
+        }
+
+        footer {
+            clear: both;
+            background-color: #2b4c7e;
+            color: white;
+            padding: 15px;
+            margin-top: 20px;
+        }
+
+        address {
+            font-style: normal;
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Page header and navigation bar -->
+    <header>
+        <h1>My Web Development Blog</h1>
+        <nav>
+            <a href="#article1">Article</a>
+            <a href="#video-section">Video</a>
+            <a href="#footer-info">Contact</a>
+        </nav>
+    </header>
+
+    <!-- Main blog content -->
+    <main id="article1">
+        <article>
+            <h2>Learning Semantic HTML</h2>
+            <p>
+                By: Flastine | Published on: <time datetime="2026-10-20">October 20, 2026</time>
+            </p>
+
+            <p>
+                In this lecture, we learned how to use semantic tags in HTML instead of using too many div tags.
+                Semantic tags make the page structure clearer and easier to understand.
+            </p>
+
+            <p>
+                For example, using header, nav, main, article, aside, and footer helps organize the content
+                in a clean and meaningful way.
+            </p>
+
+            <!-- Image with caption -->
+            <figure>
+                <img src="https://via.placeholder.com/500x250?text=Semantic+HTML" alt="Semantic HTML example image">
+                <figcaption>Example image inside a figure tag</figcaption>
+            </figure>
+
+            <!-- Embedded video using iframe -->
+            <div id="video-section">
+                <h3>Helpful Video</h3>
+                <iframe width="500" height="280" src="https://www.youtube.com/embed/kUMe1FH4CHE" title="HTML Tutorial Video"></iframe>
+            </div>
+        </article>
+    </main>
+
+    <!-- Sidebar with extra links -->
+    <aside>
+        <h3>More Topics</h3>
+        <ul>
+            <li>HTML Forms</li>
+            <li>Input Validation</li>
+            <li>Images and Media</li>
+            <li>Semantic Elements</li>
+        </ul>
+    </aside>
+
+    <!-- Footer and author contact info -->
+    <footer id="footer-info">
+        <p>Assignment 3 - Web Programming 1</p>
+        <address>
+            Email: flastinemohammed@gmail.com<br>
+        </address>
+    </footer>
+
+</body>
+</html>
